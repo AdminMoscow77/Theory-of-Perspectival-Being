@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or reference this work, please cite it using the metadata below."
+title: "Theory of Perspectival Being (TPB): A Lie-Algebraic Three-Dimensional Selector"
+version: 1.0.0
+date-released: 2026-12-12
+authors:
+  - family-names: "Kroza"
+    given-names: "Andrey"
+    email: "ankroza@yandex.ru"
+repository-code: "https://github.com/AdminMoscow77/Theory-of-Perspectival-Being"
+keywords:
+  - "Lie algebras"
+  - "Krozaster Principle"
+  - "Theory of Perspectival Being"
+  - "Mathematical physics"
+  - "Ontology"
+
