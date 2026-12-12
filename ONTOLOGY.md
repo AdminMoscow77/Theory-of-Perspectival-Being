@@ -1,74 +1,141 @@
-# Theory of Perspectival Being (TPB): Ontological & Interpretive Framework
+# Ontology & Cosmological Framework of the Theory of Perspectival Being (TPB)
 
-> **Methodological Status / Методологический статус:**  
-> This document records the author's ontological, cosmological, and ethical interpretations of the **Theory of Perspectival Being (TPB)**. Unlike the core Lie-algebraic selector theorem presented in `README.md` (which is strictly proved within pure linear algebra), the propositions below constitute an **open philosophical and physical research program** and are not part of the formal mathematical proof.  
->
-> *Настоящий документ фиксирует авторскую онтологическую, космологическую и этическую интерпретацию **Теории перспективного бытия (TPB)**. В отличие от базовой теоремы о трёхмерном селекторе на алгебрах Ли в `README.md` (которая строго доказана средствами линейной алгебры), изложенные ниже положения представляют собой **открытую философскую и физическую исследовательскую программу** и не входят в состав формального математического доказательства.*
+Author: Kroza Andrey
 
 ---
 
-## English Version
+## 1. The Ontological Boundary $N$: Singular Nothing = Singular Everything
 
-### 1. Krozaster as Pure Difference of Perspective
-In classical physics, space and time are presupposed as a passive background container in which translations commute ($[\partial_x, \partial_y] = 0$). In TPB, the ontological order is inverted: what is primary is **Krozaster — the very difference of perspective itself**.
+Classical cosmology begins with an unexplained empty container ("space" and "time") filled with pre-existing matter. TPB inverts this picture.
 
-* **Why differences cannot be silent ($\ker\beta = 0$):** If two independent directional perspectives $x \wedge y \neq 0$ commuted ($[x, y] = 0$), they would constitute an ontologically empty distinction — a difference that produces no internal operational transformation. Because Krozaster *is* active perspectival difference, no non-trivial contrast can remain inert.
-* **Non-degeneracy of higher-order differences ($[[V,V],[V,V]] \neq 0$):** The act of distinguishing does not collapse on the second step. Together with $\ker\beta = 0$, this forces any infinite- or finite-dimensional real Lie-algebraic carrier of distinctions to collapse strictly to $\dim_{\mathbb{R}} V = 3$ ($\mathfrak{so}(3)$ or $\mathfrak{sl}(2, \mathbb{R})$). Three-dimensionality is thus interpreted as the structural price for non-degenerate perspectival difference.
-
-### 2. Synchronous (Atemporal) Stratification of the Seven Levels
-The seven-level architecture of TPB (from the boundary $N$ to localized realization) must **not** be read as a chronological sequence of events in time.
-
-* **Ontological grounding, not temporal succession:** Space and time emerge only at **Level 4** (*Admissible Structures / Stabilization of Forms*). Consequently, Levels 1–3 cannot precede Level 4 "in time."
-* **Simultaneous presence:** All seven levels coexist *at once* in every act of realized being as a synchronous hierarchy of ontological grounding—analogous to how optical dispersion separates a single beam into a spectrum simultaneously rather than sequentially. Level 7 (the localized perspective) is the vantage point from which the entire synchronous cross-section unfolds back to $N$.
-
-### 3. Cosmological Hypothesis: Dark Matter as Unactualized Perspectives
-Within the relational-metric framework of TPB, the Krozaster clause **$KR_E$ (Exhaustive Admissible Extension)** requires that no admissible finite possibility be arbitrarily discarded from the realized closure. This suggests a structural distinction between two modes of realization:
-
-* **Baryonic (Visible) Matter — Actualized Perspectives:** Structures that achieve full localization across Levels 5–7, entering into differentiated electromagnetic and local interactions as distinct centers of observation.
-* **Dark Matter — Unactualized (Non-Localized) Perspectives:** Admissible configurations that do not localize into luminous, interacting particles at Levels 5–7, yet remain retained within the global geometric balance at **Level 4** by virtue of $KR_E$. Lacking electromagnetic emission or absorption, they manifest solely through their metric and gravitational contribution, stabilizing the geometric scaffolding of galaxies.
-
-### 4. Ethics of Perspectival Generation
-In TPB, ethics does not require an external command; it follows directly from the structural condition of being's completeness ($KR_E$) and non-degeneracy:
-
-* **Good as Generation:** Acting in alignment with the Krozaster Principle—generating new non-degenerate perspectives, fostering clarity, creativity, and preserving the space for other viewpoints to exist and unfold.
-* **Evil as Annihilation:** Forcefully collapsing distinctions to zero—suppressing, silencing, or destroying the perspectives of others, thereby shrinking the realized closure of being itself.
-
-### 5. The Boundary $N$ and the Absence of Absolute Non-Being
-At the foundational boundary $N$, **Singular Nothing and Singular Everything ($N = \mathrm{GOD}$)** coincide.
-
-* Because time belongs solely to the structural stabilization at Level 4, there is no chronological "after" beyond the finite spatial-temporal frame in which being could vanish into nothingness.
-* The end of a localized perspective at Level 7 is the dissolution of a specific finite boundary, not an annihilation into void: what remains beyond local differentiation is the undivided totality of $N$, in which all admissible differences are perpetually grounded. Yet precisely because un-differentiated totality would be indistinguishable from nothingness, every lived perspective at Level 7 carries irreplaceable ontological value.
+- Primordial Non-Duality ($N$): At the root of the system lies the ontological boundary $N$ — not as a void or absence of being, but as undivided, infinite potentiality.
+- Coincidence of Opposites: Because $N$ contains no internal differentiation prior to perspective, Singular Nothing (zero actualized distinctions) and Singular Everything (the totality of all possible distinctions) coincide.
+- All Is All: Local reality is never separated from $N$; every realized point is an internal cross-section of $N$ itself.
 
 ---
 
-## Русская версия
+## 2. The Krozaster Principle ($\mathrm{KrP}$): Primacy of Act-Difference
 
-### 1. Крозастер как само различие перспективы
-В классической физике пространство и время задаются заранее как пассивный фон, где независимые сдвиги коммутируют ($[\partial_x, \partial_y] = 0$). В TPB онтологический порядок перевёрнут: первичным выступает **Крозастер — само различие перспективы**.
+Reality does not begin with "things" (substances), but with action as non-degenerate perspectival distinction ($x \neq y$).
 
-* **Запрет на «немые» различия ($\ker\beta = 0$):** Если бы два линейно независимых перспективных направления $x \wedge y \neq 0$ коммутировали ($[x, y] = 0$), это означало бы существование онтологически пустого различия, не порождающего никакого внутреннего изменения. Поскольку Крозастер *и есть* действенное различие перспективы, ни один нетривиальный бивекторный контраст не может оставаться холостым.
-* **Неисчерпаемость различия ($[[V,V],[V,V]] \neq 0$):** Акт различения не вырождается на втором шаге. Вместе с условием $\ker\beta = 0$ это без каких-либо гипотез о конечномерности обрубает размерность носителя до $\dim_{\mathbb{R}} V = 3$ и оставляет только алгебры $\mathfrak{so}(3)$ и $\mathfrak{sl}(2, \mathbb{R})$. Трёхмерность выступает как структурная цена за то, чтобы различия вообще могли существовать без схлопывания.
+- Krozaster as Difference-in-Act: A perspective exists only insofar as it maintains a non-collapsing distinction ($\ker\beta = 0$) relative to other perspectives.
+- Four Generative Clauses:
+  - $KR_F$ (Finitude / Non-degeneracy): Perspectives cannot collapse into trivial identity without ceasing to exist as perspectives.
+  - $KR_E$ (Exhaustiveness / Completeness): No potential perspective is lost from the totality of $N$; un-actualized configurations remain structurally accounted for within the whole.
+  - $KR_R$ (Relationality): Identity is strictly relational ($\rho(x, y)$); isolated points have no intrinsic properties outside relation.
+  - $KR_C$ (Closure / Consistency): Mutual perspectives must close consistently under composition, forcing the 3-dimensional Lie-algebraic lock ($\dim_{\mathbb{R}} V = 3$, $V \cong \mathfrak{so}(3)$ or $\mathfrak{sl}(2, \mathbb{R})$).
 
-### 2. Вневременная (синхронная) стратификация семи уровней
-Семиуровневая архитектура TPB (от границы $N$ до локализованной реализации) **не является** хронологической последовательностью событий во времени.
+---
 
-* **Онтологическое обоснование вместо хронологии:** Пространство и время возникают только на **4-м уровне** (*Допустимые структуры / стабилизация форм*). Следовательно, уровни 1–3 не могут предшествовать 4-му уровню «во времени».
-* **Одновременное присутствие:** Все семь уровней существуют *разом* в каждом акте реализованного бытия как синхронная иерархия онтологического обоснования (grounding) — подобно тому, как призма разлагает единый луч света на спектр одновременно, а не по очереди. Седьмой уровень (локализованная перспектива) является точкой сборки, изнутри которой весь единый срез разворачивается обратно к границе $N$.
+## 3. Synchronous Stratification: The Seven Atemporal Levels
 
-### 3. Космологическая гипотеза: тёмная материя как «несостоявшиеся» перспективы
-В рамках реляционно-метрической архитектуры TPB клауза Крозастера **$KR_E$ (Исчерпывающее допустимое расширение)** требует, чтобы ни одна допустимая конечная возможность не была произвольно выброшена из реализованного замыкания. Это разделяет реализацию на два режима:
+The seven levels of TPB are not a chronological sequence in which the universe evolved step-by-step in external time. They are simultaneous, synchronous cross-sections of one atemporal whole:
 
-* **Барионная (видимая) материя — «состоявшиеся» перспективы:** Структуры, прошедшие полный путь локализации на уровнях 5–7, вступившие в дифференцированные электромагнитные взаимодействия и ставшие наблюдаемыми друг для друга центрами сборки.
-* **Тёмная материя — «несостоявшиеся» (нелокализованные) перспективы:** Допустимые конфигурации различий, которые не дошли до локализации в виде видимых частиц на уровнях 5–7, но в силу принципа полноты ($KR_E$) удерживаются в общем геометрическом балансе на **4-м уровне**. Не участвуя в электромагнитном обмене, они проявляются исключительно как гравитационно-метрический каркас, удерживающий структуру галактик.
+1. Level 1 — $N$: The Boundary: Undivided potentiality (Singular Nothing = Singular Everything).
+2. Level 2 — Distinction (Krozaster): Primordial split ($x \neq y$), emergence of active perspectival rays.
+3. Level 3 — Relation Space: Networks of relational bonds $\rho(x, y)$ and antisymmetric composition $\beta: \Lambda^2 V \to V$.
+4. Level 4 — Admissible Structures (Space & Time): The algebraic lock ($\ker\beta = 0 \implies \dim_{\mathbb{R}} V = 3$) forces three-dimensional carrier geometry; time emerges specifically here as the mode of sustaining stable structures across relational updates.
+5. Level 5 — Orientations & Measures: Metric comparisons $d(x, y)$, triangulation, and spherical/hyperbolic geometry.
+6. Level 6 — Complex Life & Forms: Recursive, self-sustaining hierarchies of relational complexity.
+7. Level 7 — Locality of Realization ($X \cong \mathbb{R}^3$): The concrete lived locus of nature, matter, and the observer.
 
-### 4. Этика порождения перспектив
-В TPB этика не вводится как внешний свод запретов, а вытекает из самого условия полноты ($KR_E$) и невырожденности бытия:
+Because time belongs strictly to Level 4 (and its projection onto Levels 5–7), absolute death or annihilation into nothingness does not exist: a local perspective completes its temporal trajectory on Level 7, yet its structural ground in $N$ remains timelessly intact.
 
-* **Добро как порождение:** Действие в согласии с Принципом Крозастера — порождение новых невырожденных перспектив, поддержка ясности, творчества и сохранение пространства для реализации чужих точек зрения.
-* **Зло как обнуление:** Насильственное схлопывание различий в ноль — подавление или уничтожение чужих перспектив, которое сужает и обедняет само пространство реализации бытия.
+---
 
-### 5. Граница $N$ и отсутствие абсолютного небытия
-На предельной онтологической границе $N$ **Единое Ничто и Единое Всё ($N = \mathrm{GOD}$)** тождественны.
+## 4. Cosmological Balance: Visible Matter, Dark Matter, and Black Holes
 
-* Поскольку время принадлежит исключительно структурной стабилизации на 4-м уровне, за пределами конечной пространственно-временной развёртки не существует хронологического «после», в котором бытие могло бы исчезнуть.
-* Завершение отдельной локальной перспективы на 7-м уровне означает снятие конкретного конечного ограничения, но не исчезновение в пустоту: за пределом локальной формы остаётся нераздельная полнота $N$, в которой вневременно удержаны все допустимые различия. При этом, поскольку неразличенное «Всё» было бы неотличимо от «Ничто», каждая проживаемая на 7-м уровне перспектива обладает абсолютной онтологической ценностью.
+Within the completeness clause ($KR_E$) and the non-degeneracy condition ($\ker\beta = 0$), cosmic phenomenology forms a closed three-phase cycle:
+
+- Visible Matter (Actualized Perspectives): Perspectives that achieve full local differentiation ($x \neq y$) and metric stability on Level 7 ($X \cong \mathbb{R}^3$), interacting via localized fields and baryonic structures.
+- Dark Matter (Un-actualized Perspectives, $KR_E$): Potential perspectives that have not localized into baryonic structures on Level 7, yet remain conserved within the global relational manifold by the completeness principle $KR_E$, forming the large-scale gravitational and metric scaffolding of the cosmos.
+- Black Holes (Local Collapse of Perspectives): Regions of extreme relational density where realized perspectives fold back toward the boundary $N$ ($\ker\beta \to 0$ for an external observer). At the event horizon, internal spatial-temporal differentiation ceases to be locally resolvable from outside, yet by $KR_E$ the underlying perspectival weight is preserved in the external metric geometry rather than annihilated.
+
+---
+
+## 5. Rational Ethics: Vector of Generation vs. Collapse
+
+In TPB, ethics is a structural vector aligned with the architecture of being:
+
+- Good (Generating Perspectives): Any action that expands, sustains, and enriches non-degenerate perspectives ($x \neq y$), increasing relational depth and realization on Level 7.
+- Evil (Collapsing Perspectives to Zero): Any action that reduces, suppresses, or forcibly collapses living perspectives toward zero ($\ker\beta \neq 0$), acting against the generative principle of Krozaster.
+
+---
+
+## 6. Implications of the Complete Theory
+
+1. Necessity of Three Dimensions: Three-dimensional space ($d = 3$) is not an empirical accident, but a mathematical necessity of relational consistency.
+2. Unified Quantum-Gravitational Geometry: General relativity and quantum mechanics emerge as dual projections of the same $\mathfrak{so}(3) / \mathfrak{sl}(2, \mathbb{R})$ relational selector.
+3. Reintegration of Observer and Cosmos: Matter, spacetime, consciousness, and ethics are united within a single coherent ontology.
+
+---
+
+# Онтология и космологическая картина мира Теории перспективного бытия (TPB)
+
+Автор: Кроза Андрей
+
+---
+
+## 1. Онтологическая граница $N$: Единое Ничто = Единое Всё
+
+Классическая космология начинается с необъяснённого пустого контейнера («пространства» и «времени»), наполненного готовой материей. TPB переворачивает эту картину.
+
+- Первичная недвойственность ($N$): В основании системы лежит онтологическая граница $N$ — не как пустота или отсутствие бытия, а как нераздельная, бесконечная потенциальность.
+- Совпадение противоположностей: Поскольку до акта перспективы в $N$ нет внутреннего разделения, Единое Ничто (ноль актуальных различий) и Единое Всё (полнота всех возможных различий) совпадают.
+- Всё и есть всё: Локальная реальность никогда не оторвана от $N$; любая реализованная точка есть внутренний срез самого $N$.
+
+---
+
+## 2. Принцип Крозастера ($\mathrm{KrP}$): первичность действенного различия
+
+Реальность начинается не с «вещей» (субстанций), а с действия как невырожденного перспективного различия ($x \neq y$).
+
+- Крозастер как различие в акте: Перспектива существует лишь постольку, поскольку удерживает невырожденное различие ($\ker\beta = 0$) по отношению к другим перспективам.
+- Четыре порождающих условия:
+  - $KR_F$ (Конечность / невырожденность): Перспективы не могут схлопнуться в тривиальное тождество, не перестав существовать как перспективы.
+  - $KR_E$ (Исчерпываемость / полнота): Ни одна потенциальная перспектива не исчезает из полноты $N$; неактуализированные конфигурации структурно сохраняются в составе целого.
+  - $KR_R$ (Реляционность): Идентичность строго реляционна ($\rho(x, y)$); изолированные точки вне отношений не обладают внутренними свойствами.
+  - $KR_C$ (Замкнутость / согласованность): Взаимные перспективы обязаны согласованно замыкаться при композиции, что вынуждает трёхмерный алгебраический замок ($\dim_{\mathbb{R}} V = 3$, $V \cong \mathfrak{so}(3)$ или $\mathfrak{sl}(2, \mathbb{R})$).
+
+---
+
+## 3. Синхронная стратификация: семь вневременных уровней
+
+Семь уровней TPB — это не хронологическая последовательность, в которой Вселенная развивалась шаг за шагом во внешнем времени. Это одновременные, синхронные срезы единого вневременного целого:
+
+1. Уровень 1 — $N$: Граница: Нераздельная потенциальность (Единое Ничто = Единое Всё).
+2. Уровень 2 — Различие (Крозастер): Первичное расщепление ($x \neq y$), возникновение действенных лучей перспективы.
+3. Уровень 3 — Пространство отношений: Сети реляционных связей $\rho(x, y)$ и кососимметрическая композиция $\beta: \Lambda^2 V \to V$.
+4. Уровень 4 — Допустимые структуры (Пространство и Время): Алгебраический замок ($\ker\beta = 0 \implies \dim_{\mathbb{R}} V = 3$) вынуждает трёхмерную геометрию носителя; время возникает именно здесь как способ удержания устойчивых структур при обновлении отношений.
+5. Уровень 5 — Ориентации и меры: Метрические сравнения $d(x, y)$, триангуляция и сферическая/гиперболическая геометрия.
+6. Уровень 6 — Сложная жизнь и формы: Рекурсивные, самоподдерживающиеся иерархии реляционной сложности.
+7. Уровень 7 — Локальность реализации ($X \cong \mathbb{R}^3$): Конкретный проживаемый локус природы, материи и наблюдателя.
+
+Поскольку время принадлежит исключительно 4-му уровню (и его проекции на уровни 5–7), абсолютной смерти или исчезновения в небытие не существует: локальная перспектива завершает свою временную траекторию на 7-м уровне, но её структурное основание в $N$ остаётся вневременным и неразрушимым.
+
+---
+
+## 4. Космологический баланс: видимая материя, тёмная материя и чёрные дыры
+
+В рамках принципа полноты ($KR_E$) и условия невырожденности ($\ker\beta = 0$) космологические феномены образуют единый трёхфазный цикл:
+
+- Видимая материя (состоявшиеся перспективы): Перспективы, достигшие полной локальной различимости ($x \neq y$) и метрической устойчивости на 7-м уровне ($X \cong \mathbb{R}^3$), проявляющиеся как локализованные поля и барионные структуры.
+- Тёмная материя («несостоявшиеся» перспективы, $KR_E$): Потенциальные перспективы, которые не локализовались в виде барионной материи на 7-м уровне, но удерживаются в общем реляционном многообразии принципом полноты $KR_E$, формируя крупномасштабный гравитационно-метрический каркас Вселенной.
+- Чёрные дыры (локальный распад / сворачивание перспектив): Области экстремальной реляционной плотности, где реализованные перспективы сворачиваются обратно к границе $N$ ($\ker\beta \to 0$ для внешнего наблюдателя). На горизонте событий внутренняя пространственно-временная дифференциация перестаёт быть различимой извне, однако в силу $KR_E$ их суммарный перспективный вклад не уничтожается бесследно, а сохраняется во внешней метрической геометрии.
+
+---
+
+## 5. Рациональная этика: вектор порождения против схлопывания
+
+В TPB этика — это структурный вектор, сонаправленный с устройством самого бытия:
+
+- Добро (порождение перспектив): Любое действие, которое раскрывает, поддерживает и умножает невырожденные перспективы ($x \neq y$), увеличивая реляционную глубину и реализацию на 7-м уровне.
+- Зло (обнуление перспектив): Любое действие, которое подавляет, разрушает или принудительно схлопывает живые перспективы в ноль ($\ker\beta \neq 0$), действуя против порождающего принципа Крозастера.
+
+---
+
+## 6. Следствия полной теории
+
+1. Необходимость трёх измерений: Трёхмерность пространства ($d = 3$) — не случайный эмпирический факт, а математическая необходимость реляционной согласованности.
+2. Единая квантово-гравитационная геометрия: Общая теория относительности и квантовая механика предстают как две проекции одного и того же реляционного селектора $\mathfrak{so}(3) / \mathfrak{sl}(2, \mathbb{R})$.
+3. Воссоединение наблюдателя и космоса: Материя, пространство-время, сознание и этика объединяются в единую непротиворечивую онтологию.
