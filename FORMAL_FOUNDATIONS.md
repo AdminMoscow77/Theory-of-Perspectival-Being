@@ -32,29 +32,29 @@ Then $`G`$ is unimodular, and its Lie algebra $`V = T_e G`$ satisfies $`\mathrm{
 Proof:
 1. For any $`g \in G`$ and measurable $`A \subset G`$, applying inversion-invariance and left-invariance sequentially gives right-invariance:
 
-   $$
+   ```math
    \mu(Ag) = \mu\big((Ag)^{-1}\big) = \mu\big(g^{-1} A^{-1}\big) = \mu(A^{-1}) = \mu(A).
-   $$
+   ```
 
    Thus $`\mu`$ is bi-invariant (simultaneously a left and right Haar measure).
 2. Consequently, $`\mu`$ is invariant under every inner automorphism (conjugation) $`C_g(h) := g h g^{-1}`$:
 
-   $$
+   ```math
    \mu\big(C_g(A)\big) = \mu(g A g^{-1}) = \mu(A g^{-1}) = \mu(A).
-   $$
+   ```
 
 3. The differential $`d(C_g)_e : T_e G \to T_e G`$ is the adjoint operator $`\mathrm{Ad}_g : V \to V`$. Since $`\mu`$ is given by a smooth positive volume density on $`G`$, the invariance $`C_g^*\mu = \mu`$ evaluated at $`e`$ forces:
 
-   $$
+   ```math
    |\det(\mathrm{Ad}_g)| = 1 \qquad \forall g \in G.
-   $$
+   ```
 
 4. Because $`G`$ is connected and $`\det(\mathrm{Ad}_e) = +1`$, continuity implies $`\det(\mathrm{Ad}_g) = +1`$ for all $`g \in G`$.
 5. Setting $`g(t) = \exp(tu)`$ ($`u \in V`$) and differentiating at $`t = 0`$:
 
-   $$
+   ```math
    0 = \left.\frac{d}{dt}\right|_{t=0} \det\big(\exp(t\,\mathrm{ad}_u)\big) = \left.\frac{d}{dt}\right|_{t=0} e^{t\,\mathrm{tr}(\mathrm{ad}_u)} = \mathrm{tr}(\mathrm{ad}_u) \qquad \forall u \in V. \quad \blacksquare
-   $$
+   ```
 
 ---
 
@@ -119,27 +119,27 @@ $$
 2. Split branch ($`V \cong \mathfrak{sl}(2, \mathbb{R})`$): In the standard basis $`\{h, e, f\}`$ with $`[h, e] = 2e`$, $`[h, f] = -2f`$, $`[e, f] = h`$:
    - Setting $`w = h`$ for the pairs $`(h, e)`$, $`(h, f)`$, $`(e, e)`$, $`(f, f)`$ yields:
 
-     $$
+     ```math
      2g(h, e) = 0, \quad -2g(h, f) = 0, \quad 4g(e, e) = 0, \quad -4g(f, f) = 0.
-     $$
+     ```
 
    - Setting $`w = e, u = h, v = f`$ gives $`g(-2e, f) + g(h, h) = 0 \implies g(h, h) = 2g(e, f)`$.
    - Direct trace calculation gives $`B(h, h) = 8`$, $`B(e, f) = B(f, e) = 4`$, and zero for all other basis pairs, hence $`g = \frac{g(e, f)}{4} B`$.
    - Passing to the basis
 
-     $$
+     ```math
      T := \frac{1}{2\sqrt{2}}(e - f), \qquad X_1 := \frac{1}{2\sqrt{2}} h, \qquad X_2 := \frac{1}{2\sqrt{2}}(e + f),
-     $$
+     ```
 
      direct evaluation gives $`B(T, X_1) = B(T, X_2) = B(X_1, X_2) = 0`$ and:
 
-     $$
+     ```math
      B(T, T) = \frac{1}{8}\big(B(e,e) - 2B(e,f) + B(f,f)\big) = -1,
-     $$
+     ```
 
-     $$
+     ```math
      B(X_1, X_1) = \frac{1}{8} B(h, h) = +1, \qquad B(X_2, X_2) = \frac{1}{8}\big(B(e,e) + 2B(e,f) + B(f,f)\big) = +1.
-     $$
+     ```
 
    Thus $`B = \mathrm{diag}(-1, +1, +1)`$, which has Lorentzian signature $`(-, +, +)`$. $`\blacksquare`$
 
@@ -154,9 +154,9 @@ Proof:
 2. For any $`u, v \in V`$, skew-symmetry of $`\beta`$ gives $`\omega(u, v, v) = g_{\mathfrak{so}(3)}(u, \beta(v, v)) = 0`$.
 3. By infinitesimal $`\mathrm{Ad}`$-invariance of $`g_{\mathfrak{so}(3)}`$, setting $`u = v`$ gives:
 
-   $$
+   ```math
    \omega(u, u, w) = g_{\mathfrak{so}(3)}(u, [u, w]) = -g_{\mathfrak{so}(3)}([u, u], w) = 0.
-   $$
+   ```
 
    Because $`\omega`$ vanishes whenever two adjacent arguments coincide, $`\omega \in \Lambda^3 V^*`$ is completely alternating.
 4. In the oriented orthonormal basis $`\{e_1, e_2, e_3\}`$ with $`[e_i, e_j] = \varepsilon_{ijk} e_k`$, we have $`\omega(e_1, e_2, e_3) = g_{\mathfrak{so}(3)}(e_1, e_1) = 1 \neq 0`$, and $`\beta(u, v)`$ satisfies $`g_{\mathfrak{so}(3)}(w, \beta(u, v)) = \omega(w, u, v)`$, uniquely characterizing the standard oriented cross product $`u \times v`$ in $`\mathbb{R}^3`$. $`\blacksquare`$
@@ -172,23 +172,23 @@ Remark: This theorem constructs a canonical 4-dimensional Lorentzian representat
 Proof:
 1. Let $`\mathcal{H}_2(\mathbb{C}) := \{X \in M_2(\mathbb{C}) \mid X^\dagger = X\}`$. Every $`X \in \mathcal{H}_2(\mathbb{C})`$ decomposes uniquely over $`\mathbb{R}`$ in the Pauli basis $`\{I, \sigma_1, \sigma_2, \sigma_3\}`$ as:
 
-   $$
+   ```math
    X = x^0 I + x^1 \sigma_1 + x^2 \sigma_2 + x^3 \sigma_3 = \begin{pmatrix} x^0 + x^3 & x^1 - i x^2 \\ x^1 + i x^2 & x^0 - x^3 \end{pmatrix}, \qquad (x^0, x^1, x^2, x^3) \in \mathbb{R}^4.
-   $$
+   ```
 
    Hence $`\dim_{\mathbb{R}} \mathcal{H}_2(\mathbb{C}) = 4`$.
 2. The determinant defines a real quadratic form on $`\mathcal{H}_2(\mathbb{C})`$:
 
-   $$
+   ```math
    Q(X) := \det(X) = (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2,
-   $$
+   ```
 
    whose polarization $`\eta(X, Y) := \frac{1}{2}\big(Q(X + Y) - Q(X) - Q(Y)\big)`$ is the flat Minkowski inner product of signature $`(1, 3)`$.
 3. Define the action of $`A \in \mathrm{SL}(2, \mathbb{C})`$ on $`\mathcal{H}_2(\mathbb{C})`$ by $`\Phi_A(X) := A X A^\dagger`$. Since $`(A X A^\dagger)^\dagger = A X^\dagger A^\dagger = A X A^\dagger`$, $`\Phi_A`$ preserves $`\mathcal{H}_2(\mathbb{C})`$. Moreover,
 
-   $$
+   ```math
    \det(\Phi_A(X)) = \det(A)\det(X)\overline{\det(A)} = |\det A|^2 \det(X) = \det(X).
-   $$
+   ```
 
    Thus $`\Phi : \mathrm{SL}(2, \mathbb{C}) \to \mathrm{SO}^+(1, 3)`$ is a surjective Lie group homomorphism with kernel $`\{\pm I\}`$, realizing $`\mathcal{H}_2(\mathbb{C})`$ as flat 4D Minkowski space $`\mathbb{R}^{1,3}`$. $`\blacksquare`$
 
@@ -209,17 +209,17 @@ Remark: This establishes the discreteness of finite-dimensional irreducible repr
 Proof:
 1. Using $`[e_i, e_j] = \varepsilon_{ijk} e_k`$ in $`U(\mathfrak{so}(3))`$, we verify centrality for $`e_1`$:
 
-   $$
+   ```math
    [e_1, e_2^2 + e_3^2] = [e_1, e_2]e_2 + e_2[e_1, e_2] + [e_1, e_3]e_3 + e_3[e_1, e_3] = e_3 e_2 + e_2 e_3 - e_2 e_3 - e_3 e_2 = 0.
-   $$
+   ```
 
    Since $`[e_1, e_1^2] = 0`$, $`[e_1, C_2] = 0`$, and by cyclic symmetry $`[e_k, C_2] = 0`$ for $`k = 1, 2, 3`$. Hence $`C_2 \in Z(U(\mathfrak{so}(3)))`$.
 2. Passing to the complexified basis $`J_k := i e_k`$ ($`[J_1, J_2] = i J_3`$ cyclically) and ladder operators $`J_\pm := J_1 \pm i J_2`$, we have $`C_2 = J_1^2 + J_2^2 + J_3^2 = J_- J_+ + J_3^2 + J_3`$.
 3. By the classification of finite-dimensional irreducible representations of $`\mathfrak{sl}(2, \mathbb{C})`$, each $`W_j`$ has a unique (up to scale) highest-weight vector $`v_j \neq 0`$ satisfying $`J_+ v_j = 0`$ and $`J_3 v_j = j v_j`$ for $`j \in \{0, \frac{1}{2}, 1, \frac{3}{2}, \dots\}`$. Evaluating $`C_2`$ on $`v_j`$ yields:
 
-   $$
+   ```math
    C_2 v_j = (J_- J_+ + J_3^2 + J_3) v_j = j(j + 1) v_j.
-   $$
+   ```
 
    Since $`C_2`$ commutes with the representation action and $`W_j`$ is irreducible over $`\mathbb{C}`$, $`C_2 = j(j + 1)\,\mathrm{Id}_{W_j}`$ on all of $`W_j`$. Under $`\exp(2\pi i J_3)`$, $`W_j`$ transforms by $`(-1)^{2j}`$, which equals $`+1`$ on $`\mathrm{SO}(3)`$ if and only if $`j \in \mathbb{Z}_{\ge 0}`$. $`\blacksquare`$
 
@@ -236,9 +236,9 @@ The following steps outline the open mathematical program required to connect th
 2. Open Bridge B (Variational Principle and the $`KR_E`$ Cosmological Term):
    - Open requirement: Define the explicit functional density $`\rho_{KR_E}`$ of un-actualized perspectives and prove that extremizing the relational consistency action ($`KR_C + KR_E`$) uniquely selects the Einstein-Palatini action:
 
-     $$
+     ```math
      S[e, \omega] = \frac{1}{16\pi G} \int_{M^4} \left( \frac{1}{2}\varepsilon_{abcd}\, e^a \wedge e^b \wedge R^{cd} - \frac{\Lambda_{KR_E}}{12}\varepsilon_{abcd}\, e^a \wedge e^b \wedge e^c \wedge e^d \right) + S_{\mathrm{matter}},
-     $$
+     ```
 
      deriving the scaling or value of $`\Lambda_{KR_E}`$ from first principles rather than inserting it phenomenologically.
 
@@ -281,29 +281,29 @@ The following steps outline the open mathematical program required to connect th
 Доказательство:
 1. Для любого $`g \in G`$ и любого измеримого $`A \subset G`$ последовательное применение инвариантности при обращении и левой инвариантности даёт правую инвариантность:
 
-   $$
+   ```math
    \mu(Ag) = \mu\big((Ag)^{-1}\big) = \mu\big(g^{-1} A^{-1}\big) = \mu(A^{-1}) = \mu(A).
-   $$
+   ```
 
    Следовательно, $`\mu`$ двусторонне инвариантна (является одновременно левой и правой мерой Хаара).
 2. Отсюда следует инвариантность $`\mu`$ относительно любого внутреннего автоморфизма (сопряжения) $`C_g(h) := g h g^{-1}`$:
 
-   $$
+   ```math
    \mu\big(C_g(A)\big) = \mu(g A g^{-1}) = \mu(A g^{-1}) = \mu(A).
-   $$
+   ```
 
 3. Дифференциал $`d(C_g)_e : T_e G \to T_e G`$ совпадает с присоединённым оператором $`\mathrm{Ad}_g : V \to V`$. Поскольку $`\mu`$ задаётся гладкой положительной плотностью объёма на $`G`$, условие $`C_g^*\mu = \mu`$ в единице $`e`$ даёт:
 
-   $$
+   ```math
    |\det(\mathrm{Ad}_g)| = 1 \qquad \forall g \in G.
-   $$
+   ```
 
 4. Так как группа $`G`$ связна и $`\det(\mathrm{Ad}_e) = +1`$, по непрерывности $`\det(\mathrm{Ad}_g) = +1`$ для всех $`g \in G`$.
 5. Подставляя $`g(t) = \exp(tu)`$ ($`u \in V`$) и дифференцируя при $`t = 0`$:
 
-   $$
+   ```math
    0 = \left.\frac{d}{dt}\right|_{t=0} \det\big(\exp(t\,\mathrm{ad}_u)\big) = \left.\frac{d}{dt}\right|_{t=0} e^{t\,\mathrm{tr}(\mathrm{ad}_u)} = \mathrm{tr}(\mathrm{ad}_u) \qquad \forall u \in V. \quad \blacksquare
-   $$
+   ```
 
 ---
 
@@ -368,27 +368,27 @@ $$
 2. Расщепимая ветвь ($`V \cong \mathfrak{sl}(2, \mathbb{R})`$): В стандартном базисе $`\{h, e, f\}`$ с $`[h, e] = 2e`$, $`[h, f] = -2f`$, $`[e, f] = h`$:
    - Подстановка $`w = h`$ для пар $`(h, e)`$, $`(h, f)`$, $`(e, e)`$, $`(f, f)`$ даёт:
 
-     $$
+     ```math
      2g(h, e) = 0, \quad -2g(h, f) = 0, \quad 4g(e, e) = 0, \quad -4g(f, f) = 0.
-     $$
+     ```
 
    - Подстановка $`w = e, u = h, v = f`$ даёт $`g(-2e, f) + g(h, h) = 0 \implies g(h, h) = 2g(e, f)`$.
    - Прямое вычисление следа даёт $`B(h, h) = 8`$, $`B(e, f) = B(f, e) = 4`$ и нули для остальных пар базисных векторов, откуда $`g = \frac{g(e, f)}{4} B`$.
    - В базисе
 
-     $$
+     ```math
      T := \frac{1}{2\sqrt{2}}(e - f), \qquad X_1 := \frac{1}{2\sqrt{2}} h, \qquad X_2 := \frac{1}{2\sqrt{2}}(e + f)
-     $$
+     ```
 
      прямая проверка даёт $`B(T, X_1) = B(T, X_2) = B(X_1, X_2) = 0`$ и:
 
-     $$
+     ```math
      B(T, T) = \frac{1}{8}\big(B(e,e) - 2B(e,f) + B(f,f)\big) = -1,
-     $$
+     ```
 
-     $$
+     ```math
      B(X_1, X_1) = \frac{1}{8} B(h, h) = +1, \qquad B(X_2, X_2) = \frac{1}{8}\big(B(e,e) + 2B(e,f) + B(f,f)\big) = +1.
-     $$
+     ```
 
    Таким образом, $`B = \mathrm{diag}(-1, +1, +1)`$, что имеет лоренцеву сигнатуру $`(-, +, +)`$. $`\blacksquare`$
 
@@ -403,9 +403,9 @@ $$
 2. Для любых $`u, v \in V`$ кососимметричность $`\beta`$ даёт $`\omega(u, v, v) = g_{\mathfrak{so}(3)}(u, \beta(v, v)) = 0`$.
 3. Из инфинитезимальной $`\mathrm{Ad}`$-инвариантности $`g_{\mathfrak{so}(3)}`$ при $`u = v`$ получаем:
 
-   $$
+   ```math
    \omega(u, u, w) = g_{\mathfrak{so}(3)}(u, [u, w]) = -g_{\mathfrak{so}(3)}([u, u], w) = 0.
-   $$
+   ```
 
    Поскольку $`\omega`$ обращается в ноль при совпадении любых двух соседних аргументов, $`\omega \in \Lambda^3 V^*`$ полностью кососимметрична.
 4. В ориентированном ортонормированном базисе $`\{e_1, e_2, e_3\}`$ с $`[e_i, e_j] = \varepsilon_{ijk} e_k`$ имеем $`\omega(e_1, e_2, e_3) = g_{\mathfrak{so}(3)}(e_1, e_1) = 1 \neq 0`$, а соотношение $`g_{\mathfrak{so}(3)}(w, \beta(u, v)) = \omega(w, u, v)`$ однозначно задаёт стандартное ориентированное векторное произведение $`u \times v`$ в $`\mathbb{R}^3`$. $`\blacksquare`$
@@ -421,23 +421,23 @@ $$
 Доказательство:
 1. Пусть $`\mathcal{H}_2(\mathbb{C}) := \{X \in M_2(\mathbb{C}) \mid X^\dagger = X\}`$. Любая матрица $`X \in \mathcal{H}_2(\mathbb{C})`$ однозначно раскладывается над $`\mathbb{R}`$ по базису Паули $`\{I, \sigma_1, \sigma_2, \sigma_3\}`$:
 
-   $$
+   ```math
    X = x^0 I + x^1 \sigma_1 + x^2 \sigma_2 + x^3 \sigma_3 = \begin{pmatrix} x^0 + x^3 & x^1 - i x^2 \\ x^1 + i x^2 & x^0 - x^3 \end{pmatrix}, \qquad (x^0, x^1, x^2, x^3) \in \mathbb{R}^4.
-   $$
+   ```
 
    Отсюда $`\dim_{\mathbb{R}} \mathcal{H}_2(\mathbb{C}) = 4`$.
 2. Определитель задаёт на $`\mathcal{H}_2(\mathbb{C})`$ вещественную квадратичную форму:
 
-   $$
+   ```math
    Q(X) := \det(X) = (x^0)^2 - (x^1)^2 - (x^2)^2 - (x^3)^2,
-   $$
+   ```
 
    поляризация которой $`\eta(X, Y) := \frac{1}{2}\big(Q(X + Y) - Q(X) - Q(Y)\big)`$ является плоским скалярным произведением Минковского сигнатуры $`(1, 3)`$.
 3. Определим действие $`A \in \mathrm{SL}(2, \mathbb{C})`$ на $`\mathcal{H}_2(\mathbb{C})`$ формулой $`\Phi_A(X) := A X A^\dagger`$. Поскольку $`(A X A^\dagger)^\dagger = A X^\dagger A^\dagger = A X A^\dagger`$, действие сохраняет $`\mathcal{H}_2(\mathbb{C})`$. Кроме того,
 
-   $$
+   ```math
    \det(\Phi_A(X)) = \det(A)\det(X)\overline{\det(A)} = |\det A|^2 \det(X) = \det(X).
-   $$
+   ```
 
    Таким образом, $`\Phi : \mathrm{SL}(2, \mathbb{C}) \to \mathrm{SO}^+(1, 3)`$ — сюръективный гомоморфизм групп Ли с ядром $`\{\pm I\}`$, реализующий $`\mathcal{H}_2(\mathbb{C})`$ как плоское 4D-пространство Минковского $`\mathbb{R}^{1,3}`$. $`\blacksquare`$
 
@@ -458,17 +458,17 @@ $$
 Доказательство:
 1. Используя $`[e_i, e_j] = \varepsilon_{ijk} e_k`$ в $`U(\mathfrak{so}(3))`$, проверяем центральность для $`e_1`$:
 
-   $$
+   ```math
    [e_1, e_2^2 + e_3^2] = [e_1, e_2]e_2 + e_2[e_1, e_2] + [e_1, e_3]e_3 + e_3[e_1, e_3] = e_3 e_2 + e_2 e_3 - e_2 e_3 - e_3 e_2 = 0.
-   $$
+   ```
 
    Так как $`[e_1, e_1^2] = 0`$, получаем $`[e_1, C_2] = 0`$, и по циклической симметрии $`[e_k, C_2] = 0`$ для $`k = 1, 2, 3`$. Значит, $`C_2 \in Z(U(\mathfrak{so}(3)))`$.
 2. Переходя к комплексифицированному базису $`J_k := i e_k`$ ($`[J_1, J_2] = i J_3`$ циклически) и лестничным операторам $`J_\pm := J_1 \pm i J_2`$, имеем $`C_2 = J_1^2 + J_2^2 + J_3^2 = J_- J_+ + J_3^2 + J_3`$.
 3. По классификации конечномерных неприводимых представлений $`\mathfrak{sl}(2, \mathbb{C})`$ каждое $`W_j`$ содержит единственный (с точностью до скаляра) вектор старшего веса $`v_j \neq 0`$, удовлетворяющий $`J_+ v_j = 0`$ и $`J_3 v_j = j v_j`$ для $`j \in \{0, \frac{1}{2}, 1, \frac{3}{2}, \dots\}`$. Действие $`C_2`$ на $`v_j`$ даёт:
 
-   $$
+   ```math
    C_2 v_j = (J_- J_+ + J_3^2 + J_3) v_j = j(j + 1) v_j.
-   $$
+   ```
 
    Поскольку $`C_2`$ коммутирует с действием представления, а $`W_j`$ неприводимо над $`\mathbb{C}`$, на всём $`W_j`$ выполняется $`C_2 = j(j + 1)\,\mathrm{Id}_{W_j}`$. При действии $`\exp(2\pi i J_3)`$ пространство $`W_j`$ преобразуется с множителем $`(-1)^{2j}`$, который равен $`+1`$ на $`\mathrm{SO}(3)`$ тогда и только тогда, когда $`j \in \mathbb{Z}_{\ge 0}`$. $`\blacksquare`$
 
@@ -485,9 +485,9 @@ $$
 2. Открытый мост B (вариационный принцип и космологический член $`KR_E`$):
    - Открытая задача: явно определить функциональную плотность $`\rho_{KR_E}`$ неактуализированных перспектив и доказать, что стационарность действия реляционной согласованности ($`KR_C + KR_E`$) однозначно выделяет действие Эйнштейна — Палатини:
 
-     $$
+     ```math
      S[e, \omega] = \frac{1}{16\pi G} \int_{M^4} \left( \frac{1}{2}\varepsilon_{abcd}\, e^a \wedge e^b \wedge R^{cd} - \frac{\Lambda_{KR_E}}{12}\varepsilon_{abcd}\, e^a \wedge e^b \wedge e^c \wedge e^d \right) + S_{\mathrm{matter}},
-     $$
+     ```
 
      выводя масштаб или значение $`\Lambda_{KR_E}`$ из первых принципов, а не вводя его феноменологически.
 
